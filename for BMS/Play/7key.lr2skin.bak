@@ -1,0 +1,57 @@
+//,type,title,maker,thumbnail
+#INFORMATION,0,KCOOL SKIN (Ver 1.72),MADE BY KCOOL / Image Emco,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\thumbnail.png,
+
+//type
+//0 7KEYS
+//1 5KEYS
+//2 14KEYS
+//3 10KEYS
+//4 9KEYS
+//5 MUSICSELECT
+//6 DECIDE
+//7 RESULT
+//8 KEYCONFIG
+//9 SKINSELECT
+//10 SOUNDSET
+//11 THEME
+//12 7KYS BATTLE
+//13 5KEYS BATTLE
+//14 9KEYS BATTLE
+
+
+//カスタマイズ情報
+
+#CUSTOMOPTION,Player,920,1P,2P
+#CUSTOMOPTION,Lane Length,922,Long,Default
+#CUSTOMOPTION,Scratch,901,Left,Right
+#CUSTOMOPTION,Line of Lane,903,O,X
+#CUSTOMOPTION,Combo Size,905,Normal,Large,Small
+#CUSTOMOPTION,Bomb Size,924,Normal,Small,Smaller,Smallest
+#CUSTOMOPTION,Judge Timing,908,O,X
+#CUSTOMOPTION,Judge Line Pixel,910,10 Pixel,15 Pixel
+#CUSTOMOPTION,Judge Count,928,Default,Special Judge Count
+#CUSTOMOPTION,Laser,930,Default,Special Laser,Black,X
+#CUSTOMOPTION,Life Bar,950,Default,Special Life Bar,X
+#CUSTOMOPTION,Life Percent,955,Default,Special Life Percent,X
+#CUSTOMOPTION,Ghost Option (A),960,Target,Rate,Judge Timing,Target+Rate,Target+Judge Timing,Rate+Judge Timing,3 All Option
+#CUSTOMOPTION,Loading Speed,994,Fast(+Title Image),Fast(+Backbmp),Fast(Image+NoText),Fast(+Small Title),Default
+
+#CUSTOMFILE,Note,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Note\*.png,Note
+#CUSTOMFILE,Bomb,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Bomb\*.png,Blue Star
+#CUSTOMFILE,Judge Line,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Judge Line\*.png,blue
+#CUSTOMFILE,Time Bar,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Time Bar\*.png,Violet
+#CUSTOMFILE,Combo,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Combo\*.png,Combo 1
+#CUSTOMFILE,Full Combo,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Full Combo\*.png,LR_VIOLET
+#CUSTOMFILE,Lane Cover,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Lane Cover\*.png,Default
+#CUSTOMFILE,Background,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\Background\*.png,Black
+
+//INFORMATIONとCUSTOMIZEの終了時に入れてください。
+//必須ではありませんが、起動が少しばかり高速になります。
+#ENDOFHEADER
+
+
+//#CUSTOMOPTIONで設定したoption値は、#includeで参照しているスキンにも有効です
+
+
+//スキン分岐
+#INCLUDE,LR2files\Theme\KCOOL SKIN (Ver 1.72)\Play\7key_.csv,
